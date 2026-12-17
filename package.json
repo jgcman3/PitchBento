@@ -1,0 +1,24 @@
+{
+  "name": "pitchbento",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "import:saymyday": "node examples/saymyday/import.mjs",
+    "worker": "node server.mjs --worker",
+    "overnight": "caffeinate -i node server.mjs",
+    "format": "prettier --write public/*.{css,html,js} lib/*.mjs examples/saymyday/*.mjs server.mjs tests/*.mjs"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@napi-rs/canvas": "^1.2.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
